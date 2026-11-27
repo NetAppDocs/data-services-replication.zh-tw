@@ -311,15 +311,12 @@
   <block id="a1123cd59d7bd876c080c33906ae65ce" category="list-text">*服務*：選擇與問題相關的服務。例如，當問題具體涉及 Console 內的工作流程或功能的技術支援問題時，請選擇 *NetApp Console*。</block>
   <block id="987df7518e2afb50a860647c832afd13" category="list-text">*系統*：如果適用於儲存設備，請選擇 *Cloud Volumes ONTAP* 或 *內部部署*，然後選擇相關的工作環境。</block>
   <block id="8f8e8a86e5f52b6186a37bdf266c4320" category="paragraph">系統清單位於 Console 組織和您在頂部橫幅中選擇的 Console 代理程式的範圍內。</block>
-  <block id="77c89527ec8a9f89b24c5579d19b3b4b" category="paragraph"><block ref="77c89527ec8a9f89b24c5579d19b3b4b" category="inline-image-macro-rx" type="image"></block></block>
   <block id="178fdaf97b1d1577437f11ee9d5e5229" category="paragraph">此錯誤可能表示 NSS 帳戶及其關聯的註冊公司，與 NetApp Console 帳戶序號（例如960xxxx）或工作環境序號對應的註冊公司不一致。您可以透過下列其中一種方式尋求協助：</block>
   <block id="e1100b46295d42ed50ba7a4630710164" category="section-title">管理您的支援案例</block>
   <block id="316508a3483178100806a9d44b49aba2" category="paragraph">您可以直接透過 Console 查看和管理正在進行和已解決的支援案例。您可以管理與您的 NSS 帳戶和公司關聯的案例。</block>
   <block id="9163e8bca6fd93c080d35ab49e3efdfa" category="list-text">在 NetApp Console 中，選取 *說明 &gt; 支援*。</block>
   <block id="2019fd19051c3ef493dbbb9ca65bab87" category="list-text">選擇 *Case Management* ，如果系統提示，請將您的 NSS 帳戶新增至 Console 。</block>
   <block id="75e54e3a6fdbf43ed890669e079d7594" category="paragraph">* 案例管理 * 頁面顯示與您的 Console 使用者帳戶相關聯的 NSS 帳戶相關的未結案例。這與顯示在 *NSS 管理*頁面頂端的 NSS 帳戶相同。</block>
-  <block id="8ac6be88c1aa79062825a147fb263b0e" category="list-text">選取 <block ref="500a336e7ba1c54bcffba4e27bda4eb6" category="inline-image-macro-rx" type="image"></block>，然後選擇要顯示的欄，即可變更表格中顯示的欄。</block>
-  <block id="049b7b9fab1242f5e715952973c9474d" category="list-text">透過選取 <block ref="7381d9baeaf62eb099ce84f1a21ed5ca" category="inline-image-macro-rx" type="image"></block> 並選取其中一個可用選項來管理現有案例：</block>
   <block id="f17ab3d25fc42bd37c8ea7d6575db636" category="paragraph">若要登入 Console，您可以使用 NetApp 支援網站憑證，也可以使用您的電子郵件和密碼註冊 NetApp 雲端登入<block ref="3546779ff62edcb806e94b283f4a603a" category="inline-link-rx"></block>。</block>
   <block id="a51fe4f2726f572c4786f169e71483f9" category="paragraph">以 FSx for ONTAP 檔案系統為來源或目標的複寫關係是在 NetApp Workload Factory 中代管。您可以從 Console 系統頁面選取 FSx for ONTAP 檔案系統來管理這些關係。</block>
   <block id="7dff89424de2c82ff275391de61f441a" category="paragraph">繼續執行步驟 2，以管理非 FSx for ONTAP 複寫關係。</block>
@@ -346,16 +343,12 @@
   <block id="bd33c4539c7d6985f6edafd4a4f2ba1d" category="list-text">請務必複製上面使用的 Console 帳戶序號（960xxxx）到序號欄位中。這將加快帳戶處理速度。</block>
   <block id="9b1f48f88cd439b7a50fe3e76eb8a853" category="list-text">請按照 <block ref="2f3aba04ec49ee5f0573a6c80a1b9df2" category="inline-xref-macro-rx"></block> 下的步驟，將您的新 NSS 帳戶與您的 Console 登入資訊建立關聯。</block>
   <block id="e7e9f49f4584c68b9d97c578e73b7583" category="list-text">在 Console 右上角，選取「說明」圖示，然後選取 * 支援 *。</block>
-  <block id="38fc1b337c0ea26463916fc2913205c1" category="paragraph"><block ref="38fc1b337c0ea26463916fc2913205c1" category="inline-image-macro-rx" type="image"></block></block>
   <block id="629757336278be576456cf315303b178" category="paragraph">擁有 NetApp 支援網站帳戶後，請完成 <block ref="2f3aba04ec49ee5f0573a6c80a1b9df2" category="inline-xref-macro-rx"></block> 下的步驟，將該帳戶與您的 Console 登入建立關聯。</block>
   <block id="f22d1a855e255746a6b925a3b22f7838" category="paragraph">將 NetApp 支援網站認證資料與您的 Console 帳戶建立關聯，是啟用 Cloud Volumes ONTAP 下列關鍵工作流程的必要條件：</block>
   <block id="f3cd224f9506684fa3b5e2b89b2a566c" category="paragraph">您需要提供 NSS 帳戶，以便 Console 能夠上傳您的授權金鑰並啟用您購買期限的訂閱。這包括期限續訂時的自動更新。</block>
   <block id="daf104544b5203a46e1580e1b8583f1f" category="paragraph">將 NSS 認證資料與您的 NetApp Console 帳戶建立關聯，與將 NSS 帳戶與 Console 使用者登入建立關聯是不同的。</block>
   <block id="5bc1315a63455544e7a917a7cc968939" category="paragraph">這些 NSS 認證資料與您的特定 Console 帳戶 ID 相關聯。屬於 Console 組織的使用者可以從 *Support &gt; NSS Management* 存取這些認證資料。</block>
-  <block id="7019a39846e9a2c7f7a80eaba91e4a41" category="paragraph"><block ref="7019a39846e9a2c7f7a80eaba91e4a41" category="inline-image-macro-rx" type="image"></block></block>
   <block id="7687b0a57d5cb728d9fb892dfc814715" category="paragraph">這些行動可讓 Console 使用您的 NSS 帳戶執行授權下載、軟體升級驗證及未來支援註冊等作業。</block>
-  <block id="1d593c3f7480ada9580d93cd753c3f93" category="paragraph">這是系統產生的與您的電子郵件地址對應的 ID。您可以在 *NSS Management* 頁面的 <block ref="5444f6f0c3983523c8933a1864b2b390" category="inline-image-macro-rx" type="image"></block> 選單中找到您的電子郵件地址。</block>
-  <block id="872eaae7deb6035c20f9bfe6deefd03d" category="list-text">如果您需要刷新登入憑證令牌，<block ref="5444f6f0c3983523c8933a1864b2b390" category="inline-image-macro-rx" type="image"></block> 選單中還有一個「更新憑證」選項。</block>
   <block id="403f4a170e2d1c03d329e0f0dd8d1b84" category="section-title">2026 年 4 月 13 日</block>
   <block id="56ed5396ea479b4ed31e75f97a4377c7" category="paragraph">NetApp Console 建立於加強且重構的 BlueXP 基礎上，提供企業級的集中式管理，涵蓋本地端與雲端環境中的 NetApp 儲存與 NetApp Data Services，帶來即時洞察、更快速的工作流程，以及高度安全且合規的簡化管理。</block>
   <block id="79964b441fca8822ab19b6baa88e278c" category="paragraph">如需變更的詳細資訊，請參閱 <block ref="b78e17cf58c4e309929c8d6a69594c7d" category="inline-link-macro-rx"></block>。</block>
@@ -437,4 +430,11 @@
   <block id="d9522f626d1f11986cc977648b439857" category="doc">NetApp Replication 的法律聲明</block>
   <block id="191ecd665d4f23df6751be84c28cd454" category="doc">取得 NetApp Replication 方面的協助</block>
   <block id="ae26b22ee1188368a5b1e99847061389" category="doc">註冊以取得 NetApp Replication 支援</block>
+  <block id="6a01d74a3f012349cadafc7f0c97c86d" category="paragraph"><block ref="6a01d74a3f012349cadafc7f0c97c86d" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="e461a14ef18284f75a2b6063d614da64" category="list-text">選取 <block ref="561341289de713dd5ea2cd49d1743cab" category="inline-image-macro-rx" type="image"></block>，然後選擇要顯示的欄，即可變更表格中顯示的欄。</block>
+  <block id="cb70a108f4a6413201209cb4b6024938" category="list-text">透過選取 <block ref="babe7781192bcd33c63a8532a0937e8b" category="inline-image-macro-rx" type="image"></block> 並選取其中一個可用選項來管理現有案例：</block>
+  <block id="9c0825883c050c64e9b59af470120939" category="paragraph"><block ref="9c0825883c050c64e9b59af470120939" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="357be4e47fe6e7132dca092006062510" category="paragraph"><block ref="357be4e47fe6e7132dca092006062510" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="848755f433bd66788db4d5c6e554252d" category="paragraph">這是系統產生的與您的電子郵件地址對應的 ID。您可以在 *NSS Management* 頁面的 <block ref="6a3f89871d33c6cbc194f4f6a8275a65" category="inline-image-macro-rx" type="image"></block> 選單中找到您的電子郵件地址。</block>
+  <block id="5c680c883d2069f8039766ada41f7c1f" category="list-text">如果您需要刷新登入憑證令牌，<block ref="6a3f89871d33c6cbc194f4f6a8275a65" category="inline-image-macro-rx" type="image"></block> 選單中還有一個「更新憑證」選項。</block>
 </blocks>
